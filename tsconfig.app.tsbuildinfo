@@ -1,0 +1,1 @@
+{"root":["./src/main.ts","./src/vite-env.d.ts","./src/lib/supabase.ts","./src/router/index.ts","./src/stores/user.ts","./src/App.vue","./src/components/AppHeader.vue","./src/components/HelloWorld.vue","./src/components/VideoCard.vue","./src/views/Home.vue","./src/views/Video.vue"],"version":"5.9.3"}
